@@ -158,3 +158,7 @@ visionOS Simulator in [docs/DEVELOPING.md](docs/DEVELOPING.md).
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) lists every component and its license. *Animal
 Crossing* is Nintendo's. This project isn't affiliated with or endorsed by Nintendo, and none of
 the game's files are in the app or the repository.
+
+## Support
+
+This port brings Animal Crossing to Apple Vision Pro. It's listed on the [AVP Ports Index](https://github.com/edgytoast/avp-ports-index), which tracks every port we can find and runs a safety check on each one. If this guide got you playing, you can [buy me a coffee](https://buymeacoffee.com/adminpz) to help keep it running.
